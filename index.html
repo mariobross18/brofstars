@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Ultima Ora</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+  <canvas id="tela"></canvas>
+  <noscript>Per giocare a Ultima Ora serve JavaScript attivo nel browser.</noscript>
+
+  <!-- MOTORE DEL GIOCO (non serve toccarlo per aggiungere professori) -->
+  <script src="motore/base.js"></script>
+  <script src="motore/ciclo.js"></script>
+  <script src="motore/audio.js"></script>
+  <script src="motore/comandi.js"></script>
+  <script src="motore/mondo.js"></script>
+  <script src="motore/professore.js"></script>
+  <script src="motore/abilita.js"></script>
+  <script src="motore/bot.js"></script>
+  <script src="motore/nube.js"></script>
+  <script src="motore/disegno.js"></script>
+  <script src="motore/interfaccia.js"></script>
+  <script src="motore/hud.js"></script>
+  <script src="motore/tocco.js"></script>
+  <script src="motore/partita.js"></script>
+  <script src="motore/schermate.js"></script>
+
+  <!-- DATI: ruoli, elenco dei professori, arene -->
+  <script src="professori/ruoli.js"></script>
+  <script src="professori/elenco.js"></script>
+  <script src="arene/aula-prova.js"></script>
+  <script src="arene/aula-1.js"></script>
+
+  <!-- AVVIO: carica i professori dell'elenco e apre il menu -->
+  <script src="motore/avvio.js"></script>
+</body>
+</html>
